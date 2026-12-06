@@ -22,7 +22,7 @@ jobs:
   play-move:
     if: >-
       github.event_name == 'workflow_dispatch' ||
-      startsWith(toLower(github.event.issue.title), 'connect4:')
+      startsWith(github.event.issue.title, 'connect4:')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
