@@ -1,0 +1,76 @@
+name: Neon Connect-4 Game Engine
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      move:
+        description: "Move command (e.g. connect4: drop 4 or connect4: reset)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: connect4-board
+  cancel-in-progress: false
+
+jobs:
+  play-move:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      startsWith(toLower(github.event.issue.title), 'connect4:')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Connect-4 move
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title || github.event.inputs.move }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login || github.actor }}
+        run: python scripts/game.py
+
+      - name: Commit updated board and state
+        run: |
+          git config user.name "Roopesh-AI Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add game/state.json assets/connect4-board.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "🎮 Connect-4 move by ${{ github.event.issue.user.login || github.actor }}"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Reply and close visitor issue
+        if: github.event_name == 'issues'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.existsSync('issue_reply.txt')
+              ? fs.readFileSync('issue_reply.txt', 'utf8')
+              : 'Move processed!';
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed',
+              state_reason: 'completed',
+            });
