@@ -24,40 +24,6 @@
 
 ---
 
-## 🎮 Interactive Arcade — Play Neon Connect-4 vs Roopesh-AI!
-
-Yes, this is a **live, playable game right inside my GitHub Profile README** powered by **Python + Minimax AI + Dynamic SVG + GitHub Actions**!  
-Click any column below, hit **"Submit new issue"**, and watch **Roopesh-AI** counter your move in ~10 seconds (refresh to see your move and get added to the **Challengers Table**!).
-
-<div align="center">
-
-<img src="assets/connect4-board.svg" alt="Neon Connect-4 Live Game Board" width="96%" />
-
-<br />
-
-**Drop a Cyan Disc:** &nbsp;
-[![Col 1](https://img.shields.io/badge/Drop_Col_1-38bdf8?style=for-the-badge)](https://github.com/Roopesh431/Roopesh431/issues/new?title=connect4%3A+drop+1&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+disc+in+Column+1%21+GitHub+Actions+will+update+the+board+and+close+this+issue+automatically.)
-[![Col 2](https://img.shields.io/badge/Drop_Col_2-38bdf8?style=for-the-badge)](https://github.com/Roopesh431/Roopesh431/issues/new?title=connect4%3A+drop+2&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+disc+in+Column+2%21+GitHub+Actions+will+update+the+board+and+close+this+issue+automatically.)
-[![Col 3](https://img.shields.io/badge/Drop_Col_3-38bdf8?style=for-the-badge)](https://github.com/Roopesh431/Roopesh431/issues/new?title=connect4%3A+drop+3&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+disc+in+Column+3%21+GitHub+Actions+will+update+the+board+and+close+this+issue+automatically.)
-[![Col 4](https://img.shields.io/badge/Drop_Col_4-38bdf8?style=for-the-badge)](https://github.com/Roopesh431/Roopesh431/issues/new?title=connect4%3A+drop+4&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+disc+in+Column+4%21+GitHub+Actions+will+update+the+board+and+close+this+issue+automatically.)
-[![Col 5](https://img.shields.io/badge/Drop_Col_5-38bdf8?style=for-the-badge)](https://github.com/Roopesh431/Roopesh431/issues/new?title=connect4%3A+drop+5&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+disc+in+Column+5%21+GitHub+Actions+will+update+the+board+and+close+this+issue+automatically.)
-[![Col 6](https://img.shields.io/badge/Drop_Col_6-38bdf8?style=for-the-badge)](https://github.com/Roopesh431/Roopesh431/issues/new?title=connect4%3A+drop+6&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+disc+in+Column+6%21+GitHub+Actions+will+update+the+board+and+close+this+issue+automatically.)
-[![Col 7](https://img.shields.io/badge/Drop_Col_7-38bdf8?style=for-the-badge)](https://github.com/Roopesh431/Roopesh431/issues/new?title=connect4%3A+drop+7&body=Click+%22Submit+new+issue%22+to+drop+your+Cyan+disc+in+Column+7%21+GitHub+Actions+will+update+the+board+and+close+this+issue+automatically.)
-[![Reset](https://img.shields.io/badge/New_Game-ff874d?style=for-the-badge)](https://github.com/Roopesh431/Roopesh431/issues/new?title=connect4%3A+reset&body=Click+%22Submit+new+issue%22+to+start+a+fresh+Neon+Connect-4+match%21)
-
-</div>
-
-<!-- CONNECT4_STATUS_START -->
-**Status:** Arena reset! Click any column (1-7) below to drop the first Cyan disc.  
-**Scoreboard:** Visitors `0` · Roopesh-AI `0` · Draws `0` · Total Moves `0`
-
-**Recent Challengers:**
-
-*No moves recorded yet — be the first challenger!*
-<!-- CONNECT4_STATUS_END -->
-
----
-
 ## 🚀 Featured Engineering Builds
 
 <table>
@@ -122,17 +88,9 @@ Click any column below, hit **"Submit new issue"**, and watch **Roopesh-AI** cou
 
 ---
 
-## 🐍 Contribution Snake & 📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Roopesh431/Roopesh431/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Roopesh431/Roopesh431/output/github-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Roopesh431/Roopesh431/output/github-snake-dark.svg" />
-</picture>
-
-<br /><br />
 
 <img src="https://github-readme-stats.shion.dev/api?username=Roopesh431&theme=gotham&hide_border=false&include_all_commits=true&count_private=false" alt="Roopesh431 GitHub Stats" />
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Roopesh431&theme=gotham&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Roopesh431 Top Languages" />
